@@ -1,0 +1,17 @@
+.animated-gradient-bg {
+    background: linear-gradient(310deg, #d558ff, #ff6262, #ffa454);
+    background-size: 180% 180%;
+    animation: gradient-animation 15s ease infinite;
+  }
+
+img {
+    border-radius: 10%;
+}
+
+.svg1 {
+    border-radius: 10%;
+}
+
+.Bear {
+    border-radius: 50%;
+}
